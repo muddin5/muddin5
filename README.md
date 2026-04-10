@@ -1,25 +1,31 @@
 # Hi, I'm Misbah Uddin
 
 ## About Me:
-Computer Science Undergrad | Aspiring Developer 
+Computer Science student with hands-on experience in cybersecurity labs, including SIEM deployment, network attack simulation, and system monitoring. Interested in security operations, threat detection, and infrastructure protection.
 
 Education:
 
 - Fordham University, Bronx NY -- *On Track to graduate Fall 2026*
-- *Hoping to also earn my Cybersecurity Masters as well*
-
-The Bronx High School of Science -- Class of 2023
-
-Relevent Courses:
-  
-- Computer Science I & II, Calculus I & II, Discrete Mathematics, Intro to Robotics, Data Structures, Algorithms, Data Communication and Networks 
+- *(Hoping to also earn my Cybersecurity Masters as well)*
+- The Bronx High School of Science -- Class of 2023
 
 Current Skills:
 - *Programming Skills:*  C++,  Java,  Python
+- *Security & Networking Tools:* Wireshark, Aircrack-ng, Wazuh SIEM
+- *Systems:* Linux (Ubuntu, Kali), Windows Server 2022, Windows 11
+- *Networking:* TCP/IP, VLANs, DHCP, DNS, ARP
+- *Virtualization:* Proxmox, Virtual Machines, UTM
+- *Concepts:* SIEM, Network Monitoring, MITM Attacks, Wireless Security, Endpoint Security
 
 ## Experiences 
+**BastionX**, Bronx, NY (Jan 2026 - Present)
+*Intern*
+- Built and managed a virtualized lab environment using Proxmox with multiple operating systems (Kali Linux, Ubuntu Server, Windows 11)
+-Deployed and configured a Wazuh SIEM system to monitor endpoint activity and analyze system logs across virtual machines
+- Simulated ARP poisoning (Man-in-the-Middle attacks) between virtual machines and analyzed captured network traffic using Wireshark
+- Implemented network segmentation using VLANs and configured managed switches to control traffic and access between network segments
+  
 **Mamun's Tutorial**, Bronx, NY (November 2021 – Present)
-
 *Manager*
 - Tutor for classes of up to 20 teaching highschool math as per NYS standards: Geometry, Algebra I & II, and SAT Math
 - Lead a team of 13 tutors to ensure a productive and professional work environment
@@ -27,64 +33,10 @@ Current Skills:
 tutors, and parents
 
 **Walsh Library**, Fordham University (Sept. 2023 – Present)
-
 *Tech Assistant*
-
 - Maintain and repair 18 computer systems in the lower 2 floors for students and staff
 - Monitor ink and paper needs for 7 printers
 - Set up speakers and projectors for rooms reserved by staff for presentations
-
-# Goals
-I plan to use Github to track both my coursework, and self learning as my goals continue to only evolve.
-So far these are the sites I will be practicing on and uploading projects for.
-All sites and credits will be linked in their respective repositories, 
-but if any other students would like to use them as a guide for where to begin their own self-learning journey, feel free to reach out or use these as well, as 
-the majority of the sites I plan to use will be free so nobody has to face financial constraints
-
-**Software Development**
-- LeetCode
-- HackerRank
-- FreeCodeCamp
-- CodeAcademy
-- TheOdinProject
-
-**Cybersecurity**
-- TryHackMe
-- Cybrary 
-
-**General Certificates**
-- LinkedIn Learning (Not Free, using university email)
-- The Forage
-
-## Skills I hope to learn more about
-
-### **Web Developement**
-- Front End: HTML, Javascript, React, 
-- Back End: Flask, Node.js, Django
-
-### **Database Systems:** 
-- SQL, MongoDB, Firebase
-
-### **App Developement**
-- Kotlin, Swift, Flutter
-
-### **Machine Learning**
-- Pytorch, TensorFlow
-
-### **Cybersecurity**
-- Penetration Testing Tools: WireShark
-- Cryptography: OpenSSL, Hash Functions, Symmetric and Asymmetric Encryption
-
-### **System Administration**
-- Bash and Shell Scripting
-- PowerShell
-- Automation 
-
-
----
-If this all looks like a lot, well it is. I don't plan to enter the job market with ALL these skills ready to go, 
-but I certainly want an idea of where I should start, and I'm sure many students like me do too
-
 
   
 
