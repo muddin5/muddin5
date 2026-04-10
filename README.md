@@ -21,7 +21,7 @@ Current Skills:
 **BastionX**, Bronx, NY (Jan 2026 - Present)
 *Intern*
 - Built and managed a virtualized lab environment using Proxmox with multiple operating systems (Kali Linux, Ubuntu Server, Windows 11)
--Deployed and configured a Wazuh SIEM system to monitor endpoint activity and analyze system logs across virtual machines
+- Deployed and configured a Wazuh SIEM system to monitor endpoint activity and analyze system logs across virtual machines
 - Simulated ARP poisoning (Man-in-the-Middle attacks) between virtual machines and analyzed captured network traffic using Wireshark
 - Implemented network segmentation using VLANs and configured managed switches to control traffic and access between network segments
   
