@@ -67,7 +67,7 @@ GPA: 3.5 / 4.0 · Fordham Dean's Scholarship · FCRH Dean's Honors List
 
 **Research Assistant: Combinatorial Fusion Analysis (CFA)** — Fordham University *(Jan. 2026 – May 2026)*
 
-- Co-authored “Enhancing Visual Preference Detection with Eye Movement Gaze Cascade and Multilayer Combinatorial Fusion,” accepted for presentation at PICOM 2026.
+- Co-authored “[Enhancing Visual Preference Detection with Eye Movement Gaze Cascade and Multilayer Combinatorial Fusion](https://www.researchgate.net/scientific-contributions/Misbah-Uddin-2378907948),” accepted for presentation at PICOM 2026.
 
 **MUNA Youth** — Bronx, NY *(Sept. 2021 – Present)*  
 *Subchapter President*
