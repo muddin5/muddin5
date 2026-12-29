@@ -42,7 +42,7 @@ GPA: 3.5 / 4.0 · Fordham Dean's Scholarship · FCRH Dean's Honors List
 
 ## Experience
 
-**BastionX** — Bronx, NY *(Jan. 2026 – Present)*  
+**BastionX** — Bronx, NY *(Jan. 2026 – March 2026)*  
 *Cybersecurity Intern*
 
 - Configured and managed a Proxmox server hosting Kali Linux, Ubuntu Server, and Windows 11 virtual machines for virtualization, security testing, and lab-based IT operations.
@@ -51,7 +51,7 @@ GPA: 3.5 / 4.0 · Fordham Dean's Scholarship · FCRH Dean's Honors List
 - Completed hands-on training in virtualization, Linux and Windows administration, networking fundamentals, endpoint monitoring, and SIEM operations.
 - Gained practical experience with system hardening, log review, endpoint monitoring, and troubleshooting across Windows and Linux environments.
 
-**Walsh Library, Fordham University** — Bronx, NY *(Sept. 2023 – Present)*  
+**Walsh Library, Fordham University** — Bronx, NY *(Sept. 2023 – Dec. 2026)*  
 *Tech Assistant*
 
 - Provide first-line technical support for 18 public computer systems, diagnosing and resolving hardware, software, operating system, and connectivity issues.
