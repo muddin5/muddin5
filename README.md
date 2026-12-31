@@ -3,7 +3,7 @@
 ## About Me:
 Computer Science graduate from Fordham University based in Bronx, NY. I build hands-on infrastructure and security labs, with an interest in **identity and access management (IAM), infrastructure engineering, systems administration, and network engineering**.
 
-**LinkedIn:** [linkedin.com/in/misbah5](https://www.linkedin.com/in/misbah5)
+**LinkedIn:** [linkedin.com/in/misbahu5]([https://www.linkedin.com/in/misbah5](https://www.linkedin.com/in/misbahu5/))
 
 ## Featured Project
 
